@@ -1,0 +1,10 @@
+numpy==1.26.4 
+scipy==1.13.1 
+librosa 
+scikit-learn==1.5.1 
+pandas==2.2.2 
+matplotlib==3.9.2 
+soundfile==0.12.1
+coqui-tts==0.27.2
+joblib==1.4.2 
+tqdm==4.66.5
